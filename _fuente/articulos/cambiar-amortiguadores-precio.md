@@ -4,8 +4,8 @@ titulo_seo: Cambiar amortiguadores: precio 2027 y cuándo toca hacerlo
 categoria: coches
 resumen: Los amortiguadores se gastan tan despacio que nadie nota el momento en que dejan de funcionar, y son una de las causas más comunes de ITV desfavorable. Te explicamos cómo comprobarlos tú, cuánto cuesta cambiarlos por eje y por qué conviene no estirarlos más de la cuenta.
 descripcion: Precio de cambiar los amortiguadores en España (300-700 € el par), cuándo toca hacerlo, cómo comprobarlos tú mismo y por qué suspenden la ITV.
-fecha: 2026-12-16
-actualizado: 2026-12-16
+fecha: 2027-12-31
+actualizado: 2027-12-31
 icono: herramientas
 hero: Cambiar los amortiguadores
 alt_imagen: Ilustración de unas herramientas con la etiqueta de coches

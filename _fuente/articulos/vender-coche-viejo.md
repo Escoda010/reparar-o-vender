@@ -4,8 +4,8 @@ titulo_seo: Vender un coche viejo: cuánto te dan y cuándo compensa
 categoria: coches
 resumen: Un coche con muchos años no vale lo que dice la tabla de Hacienda ni lo que te dice el cuñado. Vale lo que alguien paga hoy por uno igual. Te damos el método para ponerle precio, las señales de que ha llegado el momento de venderlo y a quién le interesa comprarlo.
 descripcion: Cuánto vale un coche viejo al venderlo, cómo calcular su precio real, las señales de que toca dejarlo y a quién vendérselo según su estado.
-fecha: 2026-12-08
-actualizado: 2026-12-08
+fecha: 2027-12-31
+actualizado: 2027-12-31
 icono: euro
 hero: Vender un coche viejo
 alt_imagen: Ilustración de una moneda de euro con la etiqueta de coches

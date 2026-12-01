@@ -4,8 +4,8 @@ titulo_seo: Precio de las averías del coche en 2027: tabla completa
 categoria: coches
 resumen: Una tabla con el precio real de las cuarenta averías más habituales en España, ordenadas de más barata a más cara, y la regla para saber en qué punto deja de compensar arreglar un coche. Es la referencia que conviene tener delante antes de aceptar cualquier presupuesto de taller.
 descripcion: Tabla con el precio de las averías de coche más comunes en España, de la batería al motor, y la regla para saber cuándo deja de compensar repararlo.
-fecha: 2026-12-15
-actualizado: 2026-12-15
+fecha: 2027-12-31
+actualizado: 2027-12-31
 icono: herramientas
 destacado: si
 hero: Precio de las averías del coche

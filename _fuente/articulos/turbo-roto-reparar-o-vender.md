@@ -1,11 +1,11 @@
 ---
 titulo: Turbo roto: síntomas, precio de la reparación y si compensa
-titulo_seo: Turbo roto: síntomas, precio 2026 y si compensa repararlo
+titulo_seo: Turbo roto: síntomas, precio y si compensa repararlo
 categoria: coches
 resumen: El coche ha perdido fuerza de golpe, silba, echa humo o entra en modo de emergencia. No siempre es el turbo: a veces es un manguito de 40 €. Te explicamos cómo distinguirlo, cuánto cuesta cada reparación y cuándo deja de compensar.
-descripcion: Síntomas de un turbo roto, cuánto cuesta cambiarlo en 2026 (manguitos 40 €, geometría 300-600 €, turbo nuevo 1.200-2.500 €) y cuándo compensa vender el coche.
+descripcion: Turbo averiado: síntomas, cómo descartar manguitos y geometría variable, cuánto cuesta repararlo y cuándo compensa vender el coche.
 fecha: 2026-10-16
-actualizado: 2026-11-17
+actualizado: 2026-10-16
 icono: turbo
 hero: Turbo roto
 alt_imagen: Ilustración de la turbina de un turbo
@@ -89,7 +89,7 @@ Un turbo que pierde mucho aceite puede llegar a hacer que el motor se "embale" q
 
 Haz la cuenta en la [calculadora de reparar o vender](/#calculadora), y si decides vender, mira [cuánto vale un coche averiado](/blog/tasacion-coche-averiado.html).
 
-Si lo que ves es humo por el escape, el color te dice bastante antes de abrir nada: [qué significa el humo azul, blanco o negro](/blog/coche-echa-humo-escape.html). Y si el coche pierde fuerza y entra en modo de emergencia, descarta antes la [válvula EGR](/blog/valvula-egr-limpiar-o-cambiar.html), que es mucho más barata.
+Si el coche pierde fuerza y entra en modo de emergencia, descarta antes la [válvula EGR](/blog/valvula-egr-limpiar-o-cambiar.html), que suele ser más barata.
 
 ## Preguntas frecuentes
 

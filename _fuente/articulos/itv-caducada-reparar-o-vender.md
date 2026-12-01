@@ -5,7 +5,7 @@ categoria: coches
 resumen: Tu coche ha salido de la ITV con resultado desfavorable o negativo, o la tiene caducada. Te explicamos qué significa cada resultado, cuánto cuestan los defectos más comunes y cuándo sale más a cuenta vender el coche tal como está.
 descripcion: Qué hacer si el coche no pasa la ITV: desfavorable o negativa, plazos, multas, precio de los defectos comunes y si compensa reparar o vender.
 fecha: 2026-07-02
-actualizado: 2026-10-07
+actualizado: 2026-12-01
 icono: itv
 hero: Coche con la ITV caducada
 alt_imagen: Ilustración de un documento de inspección con una marca de verificación
@@ -13,8 +13,8 @@ tags: [itv, inspeccion, vender coche, multas]
 ---
 
 :::claves Lo importante en 30 segundos
-- Desfavorable: puedes circular y tienes un plazo (normalmente dos meses) para corregir y volver.
-- Negativa: el coche solo puede ir al taller o a la estación de ITV.
+- Desfavorable: solo puedes ir al taller y volver a la ITV, con un máximo de dos meses.
+- Negativa: el coche no puede moverse por sus medios; hay que llevarlo en grúa.
 - Luces, escobillas o un neumático cuestan menos de 150 €; el óxido estructural o las emisiones pueden dejar de compensar.
 :::
 
@@ -25,13 +25,13 @@ Pasar la ITV es un examen que el coche suspende más a menudo de lo que pensamos
 | Resultado | ¿Puedes circular? | Qué tienes que hacer |
 | --- | --- | --- |
 | **Favorable** | Sí | Nada. Si hay defectos leves, conviene arreglarlos antes de la próxima |
-| **Desfavorable** | Sí, durante el plazo | Reparar los defectos graves y volver a la ITV dentro del plazo (normalmente dos meses) |
-| **Negativa** | Solo para ir al taller o a la estación | Reparar los defectos muy graves y volver a pasarla |
+| **Desfavorable** | Solo para ir al taller y volver a la ITV | Reparar los defectos graves y volver en un máximo de dos meses |
+| **Negativa** | No: traslado por medios ajenos (grúa) | Reparar los defectos muy graves y volver en un máximo de dos meses |
 
-Si dejas pasar el plazo sin volver, la inspección se da por no superada y el coche queda en situación irregular: circular así se considera conducir con la ITV caducada.
+Así lo establece el [artículo 11 del Real Decreto 920/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841). Si te presentas fuera de plazo, hay que hacer una inspección completa, sin perjuicio de las sanciones.
 
 :::aviso Las multas
-Circular con la ITV caducada se sanciona con 200 €, y la cuantía es mayor si el coche tenía un resultado negativo. Además, en caso de accidente, la aseguradora puede poner problemas o repetir contra ti lo que pague. No merece la pena arriesgarse.
+Según [RACE](https://www.race.es/multas-relacionadas-con-la-itv), circular con la ITV caducada o desfavorable se sanciona con 200 €, y con 500 € si es negativa. Tener cita previa no te libra de la multa. Además, en caso de accidente, la aseguradora puede poner problemas o repetir contra ti lo que pague. No merece la pena arriesgarse.
 :::
 
 ## Los defectos más comunes y lo que cuestan
@@ -67,7 +67,7 @@ Si tienes varios defectos a la vez, suma el presupuesto total y compáralo con e
 
 ## ¿Se puede vender un coche con la ITV caducada?
 
-Sí. Es legal vender un coche con la ITV caducada o con una inspección desfavorable, siempre que se lo digas al comprador y quede reflejado en el contrato. Lo que no puede hacer el comprador es circular con normalidad hasta que la pase.
+Sí. Es legal vender un coche con la ITV caducada o con una inspección desfavorable, siempre que se lo digas al comprador y quede reflejado en el contrato. Lo que no puede hacer el comprador es circular hasta que la pase: la DGT indica que el [nuevo permiso de circulación](https://sede.dgt.gob.es/es/vehiculos/transferencias-de-vehiculos) solo es válido con la ITV en vigor.
 
 Lo que conviene saber:
 
@@ -89,11 +89,11 @@ Tienes los trámites en [papeles para vender un coche](/blog/papeles-vender-coch
 
 ### ¿Qué diferencia hay entre ITV desfavorable y negativa?
 
-Con un resultado desfavorable puedes seguir circulando durante el plazo que te dan, normalmente dos meses, para reparar los defectos y volver a la inspección. Con un resultado negativo el coche solo puede circular para ir al taller o a la estación de ITV, porque sus defectos se consideran peligrosos.
+Con un resultado desfavorable solo puedes llevar el coche al taller y volver a la estación de ITV, en un plazo máximo de dos meses. Con un resultado negativo no puede circular: el traslado desde la estación se hace por medios ajenos al vehículo, como una grúa.
 
 ### ¿Cuánto es la multa por llevar la ITV caducada?
 
-La multa por circular con la ITV caducada es de 200 €, y es mayor si el vehículo tenía un resultado de inspección negativo. Además, en caso de accidente, el seguro puede poner problemas o reclamarte después lo que haya pagado.
+La multa por circular con la ITV caducada o desfavorable es de 200 €, y de 500 € si es negativa. La cita previa no exime. Además, en caso de accidente, el seguro puede poner problemas o reclamarte después lo que haya pagado.
 
 ### ¿Se puede vender un coche con la ITV caducada?
 

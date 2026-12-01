@@ -4,8 +4,8 @@ titulo_seo: Vender un coche con un golpe: ¿pintar antes o venderlo así?
 categoria: coches
 resumen: La chapa es lo primero que ve un comprador y lo que más descuento provoca, pero arreglarla casi nunca se recupera entero en el precio. Te damos la cuenta para decidir golpe a golpe, lo que cuesta cada tipo de reparación y cómo presentar el coche para que el daño no hunda la oferta.
 descripcion: ¿Arreglar la chapa antes de vender el coche? Cuánto cuesta cada golpe, cuánto resta en el precio y cuándo compensa pintar o venderlo tal cual.
-fecha: 2026-12-14
-actualizado: 2026-12-14
+fecha: 2027-12-31
+actualizado: 2027-12-31
 icono: coche
 hero: Vender un coche con un golpe
 alt_imagen: Ilustración de un coche con la etiqueta de coches

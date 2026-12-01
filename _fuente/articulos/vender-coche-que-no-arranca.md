@@ -4,8 +4,8 @@ titulo_seo: Vender un coche que no arranca: a quién y por cuánto
 categoria: coches
 resumen: Un coche que no se mueve del sitio tiene menos compradores, pero sigue teniendo precio. Lo que cambia es a quién se lo vendes y cómo lo presentas. Esta es la guía para venderlo sin regalarlo, con lo que paga cada tipo de comprador y los papeles que necesitas.
 descripcion: Cómo vender un coche que no arranca o no funciona: cuánto pagan compradores online, desguaces y particulares, cómo presentarlo y qué papeles hacen falta.
-fecha: 2026-12-03
-actualizado: 2026-12-03
+fecha: 2027-12-31
+actualizado: 2027-12-31
 icono: coche
 hero: Vender un coche que no arranca
 alt_imagen: Ilustración de un coche con la etiqueta de coches

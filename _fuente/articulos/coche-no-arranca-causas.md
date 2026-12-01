@@ -101,7 +101,7 @@ En ambos casos, llévalo en grúa y pide un diagnóstico antes de autorizar nada
 
 La mayoría de las causas de que un coche no arranque son **baratas**: batería, bornes, bujías, calentadores, un sensor. Casi siempre compensa repararlas. Solo cuando el diagnóstico es la distribución o el motor tiene sentido hacer la cuenta de [reparar o vender](/#calculadora) con el valor de mercado del coche.
 
-Si al final resulta que la avería no compensa arreglarla, tienes la salida en [vender un coche que no arranca](/blog/vender-coche-que-no-arranca.html). Y si el testigo rojo de la batería se queda encendido con el motor en marcha, el culpable suele ser otro: [alternador roto](/blog/alternador-roto-sintomas.html).
+Si el testigo rojo de la batería se queda encendido con el motor en marcha, el culpable suele ser otro: [alternador roto](/blog/alternador-roto-sintomas.html).
 
 ## Preguntas frecuentes
 

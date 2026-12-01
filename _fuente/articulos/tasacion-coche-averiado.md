@@ -1,12 +1,12 @@
 ---
 titulo: Tasación de coche averiado: cuánto vale y cómo tasarlo sin repararlo
-titulo_seo: Tasar un coche averiado o sin ITV: cuánto vale (2026)
+titulo_seo: Tasar un coche averiado o sin ITV: cuánto vale y cómo hacerlo
 h1: Tasación de coche averiado: cuánto vale tu coche con la avería y cómo tasarlo
 categoria: coches
 resumen: Un coche averiado no vale "su precio menos la reparación". Vale lo que alguien está dispuesto a pagar asumiendo el riesgo, y eso depende del tipo de avería, de quién compra y de cómo lo presentes. Aquí tienes el método para calcularlo y dónde tasarlo, aunque esté sin ITV.
-descripcion: Cuánto vale un coche averiado en 2026: fórmula, descuento por tipo de avería, cómo tasarlo gratis y qué pagan particular, compraventa y desguace. También si está sin ITV.
+descripcion: Cómo tasar un coche averiado o sin ITV: cuánto baja el valor según la avería, el método para calcular un precio realista y a quién venderlo.
 fecha: 2026-08-02
-actualizado: 2026-11-17
+actualizado: 2026-12-01
 icono: euro
 destacado: si
 hero: Tasación de coche averiado
@@ -105,21 +105,19 @@ Tienes el proceso completo, con precios y trucos para negociar, en [dónde vende
 
 ## Tasar un coche sin ITV
 
-Si la ITV está caducada o el coche no la pasa, el precio baja por dos motivos: el comprador tiene que arrastrarlo con grúa (no puede circular legalmente) y, además, no sabe si pasará la próxima. Como regla orientativa:
+Un coche sin ITV en vigor se puede vender, pero el comprador no podrá circular con él hasta pasarla: la DGT indica que el [nuevo permiso de circulación](https://sede.dgt.gob.es/es/vehiculos/transferencias-de-vehiculos) solo es válido con la inspección al día. Para tasarlo, separa los casos:
 
-- **ITV caducada menos de 6 meses:** resta entre 150 y 300 € sobre el precio con ITV al día. Lo normal es que el comprador acepte repasarla él.
-- **ITV negativa grave (frenos, dirección, emisiones):** resta el coste estimado de la reparación más un 20-30 % de margen de riesgo. Si no sabes lo que falla, pide el informe de la última inspección en la web de tu Comunidad Autónoma; es gratuito.
-- **Coche sin ITV porque no arranca o está averiado:** se vende por el valor de piezas en manos de un comprador profesional o de un desguace. Un particular rara vez lo compra si no puede ni verlo rodar.
+- **Solo caducada:** descuenta el coste de pasarla y el traslado, y cuenta con que el comprador pedirá un margen por lo que pueda aparecer.
+- **Desfavorable o negativa:** lleva el informe al taller y pide presupuesto defecto por defecto. Ese presupuesto es el descuento de partida.
+- **No arranca:** aplica la misma fórmula que a cualquier coche averiado, sumando el traslado en grúa.
 
-Para venderlo puedes usar las compraventas y compradores online: aceptan coches sin ITV y envían grúa. El desguace lo recoge gratis en la mayoría de casos y siempre te entrega el certificado de destrucción, imprescindible para dar el coche de baja en la DGT.
+No hay un descuento fijo: pide dos o tres ofertas y compáralas con esa cuenta.
 
 ## ¿Reparar antes de vender?
 
 Solo compensa si la reparación **sube el precio de venta más de lo que cuesta**. Eso pasa con averías baratas y muy visibles: una batería, unos neumáticos, una luz. Un coche que arranca y no tiene testigos encendidos se vende mucho mejor que uno que no.
 
 Con averías caras casi nunca compensa: si reparas un motor por 3.000 €, rara vez recuperas esos 3.000 € en el precio de venta, y además asumes tú el riesgo de que aparezca otra avería durante la reparación.
-
-Para comparar el presupuesto del taller con lo que vale tu coche, tienes la referencia de precios en [cuánto cuesta arreglar cada avería](/blog/cuanto-cuesta-arreglar-coche-averiado.html).
 
 ## Preguntas frecuentes
 
@@ -141,7 +139,7 @@ Sí. Ocultar una avería que conoces puede dar lugar a una reclamación por vici
 
 ### ¿Se puede tasar un coche sin ITV?
 
-Sí. Las compraventas y los compradores online aceptan coches sin ITV e incluso recogen el vehículo si no arranca. El precio baja según el motivo: ITV caducada reciente apenas resta (150-300 €), una ITV negativa grave resta el coste de la reparación más un 20-30 %, y un coche que no arranca se tasa por valor de piezas. Un particular rara vez compra sin ver el coche en marcha.
+Sí. Parte del valor con la ITV al día y resta lo que cueste ponerlo en regla: la inspección y el traslado si solo está caducada, o el presupuesto de los defectos del informe si es desfavorable o negativa. Pide varias ofertas, porque no existe un descuento fijo.
 
 ### ¿Cuánto paga un desguace por un coche averiado?
 

@@ -1,11 +1,11 @@
 ---
-titulo: Cuánto cuesta cambiar el embrague en España, pieza por pieza
-titulo_seo: Cuánto cuesta cambiar el embrague en 2027 (precios reales)
+titulo: Cuánto cuesta cambiar el embrague y cómo revisar el presupuesto
+titulo_seo: Cuánto cuesta cambiar el embrague: precios y bimasa
 categoria: coches
-resumen: Un embrague no es una pieza, son tres o cuatro, y la mano de obra pesa más que los recambios porque hay que sacar la caja de cambios. Te desglosamos el presupuesto real, qué cambia si tu coche lleva volante bimasa y en qué se diferencian los precios entre un taller de barrio y un concesionario.
-descripcion: Precio real de cambiar el embrague en España: kit 150-400 €, mano de obra 300-700 €, volante bimasa aparte. Desglose completo y cómo revisar el presupuesto.
-fecha: 2026-12-02
-actualizado: 2026-12-02
+resumen: Entre 500 y 700 € en un utilitario y de 900 a 1.200 € con volante bimasa, según las fuentes que hemos consultado. Por qué varía tanto y qué preguntar al taller.
+descripcion: Cuánto cuesta cambiar el embrague: rangos publicados con y sin volante bimasa, por qué pesa tanto la mano de obra y qué preguntar antes de aceptar.
+fecha: 2026-12-04
+actualizado: 2026-12-04
 icono: engranaje
 hero: Cuánto cuesta cambiar el embrague
 alt_imagen: Ilustración de un engranaje con la etiqueta de coches
@@ -13,102 +13,62 @@ tags: [embrague, precios, averia coche, volante bimasa]
 ---
 
 :::claves Lo importante en 30 segundos
-- Un embrague normal cambiado sale por **400-1.200 €**; si lleva volante bimasa, **700-1.900 €**.
-- La mano de obra es más de la mitad de la factura: hay que desmontar la caja de cambios para llegar.
-- Pide siempre presupuesto desglosado, con piezas y horas separadas. Es la única forma de comparar entre talleres.
+- Referencia de 2026: 500-700 € en un utilitario y 900-1.200 € con volante bimasa.
+- La mano de obra pesa mucho: hay que descolgar la caja de cambios, entre cuatro y ocho horas.
+- Pide el presupuesto con piezas y horas por separado.
 :::
 
-El embrague es la pieza que conecta y desconecta el motor de las ruedas cada vez que pisas el pedal. Se desgasta siempre, como las pastillas de freno, solo que dura mucho más: entre 100.000 y 250.000 km según cómo conduzcas. El problema es que cuando toca cambiarlo, la factura asusta, y no por el precio de las piezas sino por dónde están colocadas.
+El embrague conecta el motor con la caja de cambios y se desgasta con el uso. Lo que encarece cambiarlo no es solo el kit, sino llegar hasta él.
 
-## Por qué sale tan caro algo que cuesta poco
+## Los precios publicados
 
-El kit de embrague en sí no es caro. Lo caro es llegar hasta él: está entre el motor y la caja de cambios, así que el taller tiene que **descolgar la caja de cambios entera** para sacarlo. Eso son entre 4 y 8 horas de trabajo según el modelo, y en algunos coches (motores transversales, tracción total, cajas automáticas) bastante más.
+| Fuente | Sin bimasa | Con bimasa |
+| --- | --- | --- |
+| [Motor16, 2026](https://www.motor16.com/las-ultimas-noticias/precio-cambio-embrague-schaeffler/) | 500-700 € (utilitario) | 900-1.200 € |
+| [Diariomotor, 2020](https://www.diariomotor.com/como/averias/volante-bimasa-precio) | Sin dato | 700-1.300 € en taller independiente |
+| [Motor.es, 2020](https://www.motor.es/noticias/cuanto-cuesta-cambiar-el-embrague-202065815.html) | 600-650 € | Unos 1.200 € |
+| [Autofácil, 2017](https://www.autofacil.es/cuesta-cambiar-embrague-coche/) | 658 € de media | 1.224 € de media |
 
-Por eso un embrague puede costar 450 € en un utilitario sencillo y 1.600 € en un monovolumen diésel con volante bimasa, con las mismas piezas de por medio.
+Tómalos como orientación: varios tienen años y tu modelo manda. Motor16 añade que en un SUV o un modelo con mucha mano de obra puede superar los 1.300 €.
 
-## El desglose de un presupuesto normal
+## Por qué varía tanto
 
-| Concepto | Precio aproximado |
-| --- | --- |
-| Kit de embrague (disco, maza y cojinete) | 150-400 € |
-| Volante bimasa, si lo lleva y está gastado | 250-600 € |
-| Mano de obra (4-8 h a 40-60 €/h) | 300-700 € |
-| Retén de cigüeñal, si se aprovecha | 15-40 € |
-| Bombín o cilindro de embrague, si falla | 60-180 € |
-| Aceite de la caja de cambios | 30-80 € |
+**La mano de obra.** Motor16 habla de entre cuatro y ocho horas de trabajo. Con esa diferencia, el precio por hora del taller cambia mucho la factura.
 
-**Totales habituales en España:**
+**La provincia.** El estudio que citaba Autofácil en 2017 encontró medias de 394 € en Huelva y 943 € en La Rioja para un kit sin bimasa.
 
-| Tipo de coche | Precio final |
-| --- | --- |
-| Utilitario gasolina sin bimasa | 400-700 € |
-| Compacto diésel con bimasa | 900-1.500 € |
-| Monovolumen o SUV diésel | 1.200-1.900 € |
-| Caja automática DSG o similar | 1.500-2.800 € |
+**El volante bimasa.** Es un volante motor en dos partes que absorbe vibraciones. Si está gastado, conviene valorar cambiarlo a la vez, porque para acceder a él hay que repetir el mismo desmontaje.
 
-## El volante bimasa: lo que dispara la factura
+## Síntomas habituales
 
-El **volante bimasa** es un volante motor partido en dos mitades unidas por muelles, que absorbe las vibraciones del motor. Lo llevan casi todos los diésel modernos y muchos gasolina desde hace quince años.
+- El motor sube de vueltas y el coche no acelera igual.
+- Huele a quemado tras una cuesta o un atasco.
+- Cuesta meter las marchas.
+- El pedal cambia de tacto o agarra muy arriba.
 
-Cuando se cambia el embrague, el taller comprueba si el bimasa tiene holgura. Si la tiene, hay que cambiarlo, porque dejarlo puesto se carga el embrague nuevo en pocos miles de kilómetros. Esa pieza sola cuesta entre 250 y 600 €, y por eso un presupuesto puede duplicarse de un día para otro.
+## Qué preguntar antes de aceptar
 
-:::aviso Cuidado con el "kit de conversión"
-Algunos talleres ofrecen sustituir el bimasa por un **volante rígido** con un kit de conversión, más barato. Funciona, pero el coche vibra más al ralentí y en marchas largas, y en algunos motores puede acabar afectando a la caja de cambios. Si lo vas a vender pronto, pregunta primero qué pierdes.
-:::
+1. ¿Cuántas horas son y a qué precio?
+2. ¿Qué marca de kit vais a montar?
+3. ¿El bimasa está incluido? ¿Me llamáis antes si hay que cambiarlo?
+4. ¿Qué garantía dais por escrito?
 
-## Síntomas de que el embrague está llegando al final
+Con las respuestas, pide otro presupuesto del mismo trabajo.
 
-- **El motor sube de vueltas pero el coche no acelera igual**, sobre todo en cuestas o en quinta y sexta. Es el síntoma más claro: el embrague patina.
-- **Olor a quemado** después de una cuesta o de un atasco largo.
-- **El pedal agarra muy arriba**, casi al final del recorrido.
-- **Cuesta meter las marchas**, especialmente la primera y la marcha atrás.
-- **Ruido metálico o traqueteo al ralentí** que desaparece al pisar el embrague: eso suele ser el cojinete o el bimasa.
+## ¿Y si el coche ya vale poco?
 
-:::truco Una prueba casera para saber si patina
-Con el coche parado, el freno de mano puesto y el motor en marcha, mete tercera y suelta el embrague despacio. Si el motor se cala, el embrague agarra bien. Si el motor sigue girando y el coche no se mueve ni se cala, está patinando. No repitas la prueba varias veces seguidas: la castiga.
-:::
-
-## Cómo revisar el presupuesto antes de aceptarlo
-
-1. **Pide piezas y mano de obra por separado.** Si te dan un único número cerrado no puedes comparar nada.
-2. **Pregunta qué marca de kit van a montar.** Las marcas de origen (las que equipan de fábrica) cuestan algo más y duran lo que deben.
-3. **Pregunta si el bimasa está incluido o aparte**, y qué pasa si al abrir ven que está gastado. Lo honesto es que te llamen antes de cambiarlo.
-4. **Pregunta por el bombín del embrague.** Es barato y está ahí al lado; cambiarlo después sería repetir medio trabajo.
-5. **Pide que te enseñen las piezas viejas** al recogerlo. Un taller serio no tiene problema.
-
-Dos o tres presupuestos del mismo trabajo pueden variar 400 € sin que ninguno sea un timo: depende de la marca de las piezas y del precio/hora del taller.
-
-## ¿Y si el coche ya tiene años?
-
-Aquí es donde la cuenta se complica. La regla práctica que usamos en toda la web: **si la reparación supera el 30-40 % de lo que vale el coche, hay que pensárselo**. Con un embrague de 1.200 € en un coche que vale 3.000 €, estás gastando el 40 % del valor en una pieza de desgaste, sabiendo que detrás pueden venir la distribución, el turbo o la caja.
-
-| Valor del coche | Embrague | % del valor | Qué suele compensar |
-| --- | --- | --- | --- |
-| 9.000 € | 1.100 € | 12 % | Reparar sin dudarlo |
-| 5.000 € | 1.100 € | 22 % | Reparar si el resto está bien |
-| 3.000 € | 1.100 € | 37 % | Zona gris: mira la ITV y el resto |
-| 1.800 € | 1.100 € | 61 % | Valorar venderlo con la avería |
-
-Tienes la decisión desarrollada en [reparar el embrague o vender el coche](/blog/reparar-embrague-o-vender-coche.html), y si te decantas por vender, en [dónde vender un coche averiado](/blog/vender-coche-averiado.html) tienes a quién y por cuánto.
+Compara el presupuesto con el valor del coche funcionando y suma las demás averías pendientes. Tienes el razonamiento en [reparar el embrague o vender el coche](/blog/reparar-embrague-o-vender-coche.html).
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta cambiar el embrague?
 
-En España lo normal son **400-700 € en un utilitario sin volante bimasa** y **900-1.500 € en un compacto diésel que sí lo lleve**. En monovolúmenes, SUV y cajas automáticas puede irse a 1.900-2.800 €. La mano de obra supone más de la mitad del total porque hay que desmontar la caja de cambios.
+Como referencia de 2026, Motor16 publica 500-700 € en un utilitario y 900-1.200 € con volante bimasa. El precio final depende del modelo y del taller.
 
 ### ¿Cuánto dura un embrague?
 
-Entre 100.000 y 250.000 km. Influye mucho el uso: ciudad con muchos semáforos, cuestas, remolques o la costumbre de apoyar el pie en el pedal lo acortan bastante. En carretera, un embrague puede pasar de los 250.000 km sin problemas.
+Motor16 habla de entre 150.000 y 250.000 km en uso normal. La ciudad y los atascos lo desgastan antes.
 
-### ¿Hay que cambiar el volante bimasa junto con el embrague?
+### ¿Hay que cambiar el bimasa a la vez?
 
-Solo si tiene holgura o está dañado, pero conviene comprobarlo siempre que se abre. Montar un embrague nuevo sobre un bimasa gastado hace que el embrague dure mucho menos y obliga a repetir toda la operación. Como la mano de obra ya está pagada, cambiarlo en ese momento sale mucho más barato que hacerlo después.
-
-### ¿Se puede conducir con el embrague patinando?
-
-Unos días y con cuidado, sí, pero no es buena idea. Patinar genera calor y puede dañar el volante motor, que es una pieza mucho más cara. Si además huele a quemado, evita cuestas y cargas. Y si llega a no transmitir fuerza, te quedas tirado.
-
-### ¿Es más barato cambiar el embrague en un taller de barrio?
-
-Normalmente sí: entre un taller independiente y un concesionario suele haber un 30-40 % de diferencia, porque el precio/hora es menor. Lo que importa es que monten piezas de marca conocida y te den garantía por escrito del trabajo. Pide el presupuesto desglosado en los dos sitios y compara pieza a pieza, no solo el total.
+Solo si está gastado, pero compruébalo al abrir: el desmontaje es el mismo y hacerlo después supone pagar otra vez la mano de obra.

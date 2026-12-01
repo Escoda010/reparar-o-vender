@@ -1,11 +1,11 @@
 ---
 titulo: Dónde vender un coche averiado y cuánto te van a pagar
-titulo_seo: Vender un coche averiado o con motor roto: cuánto pagan
+titulo_seo: Vender un coche averiado o con el motor roto: dónde y cuánto
 categoria: coches
 resumen: Particular, compraventa, comprador online o desguace: cada opción paga distinto, tarda distinto y te protege distinto. Esta es la guía para vender un coche con el motor roto, el embrague quemado o la ITV suspendida sin regalarlo y sin problemas legales después.
-descripcion: Guía 2026 para vender un coche averiado o con el motor roto en España: cuánto pagan particular, compraventa, comprador online y desguace, y cómo declarar la avería sin problemas después.
+descripcion: Cómo vender un coche averiado o con el motor roto: particular, compraventa, comprador online o desguace. Cuánto pagan y cómo declarar la avería.
 fecha: 2026-10-07
-actualizado: 2026-11-17
+actualizado: 2026-12-01
 icono: coche
 destacado: si
 hero: Dónde vender un coche averiado
@@ -99,13 +99,13 @@ Adjunta, si lo tienes, el presupuesto o el diagnóstico del taller. Así el comp
 
 ## Vender un coche con el motor roto
 
-Un coche con el motor gripado, fundido o con un golpe de biela entra en un mercado aparte. Los particulares que lo compran son casi siempre mecánicos o aficionados que quieren aprovechar la pieza, y las compraventas normales rara vez lo quieren. Tus tres salidas reales:
+Con el motor gripado o fundido hay menos interesados, porque la reparación puede acercarse a lo que vale el coche o superarlo. Tus salidas son las mismas, con matices:
 
-- **Comprador online de coches averiados.** Suelen hacer oferta en menos de 24 horas, mandan grúa y pagan por transferencia al recoger. Pagas en precio: lo normal es entre un 15 y un 40 % del valor del coche funcionando.
-- **Desguace (CAT).** Paga por peso y por valor de las piezas no dañadas (caja de cambios, inyección, puertas, interior). Entre 0 y 300 € en coches normales; más si el modelo tiene demanda de recambios. Te da el certificado de destrucción, que es lo que te quita el coche de tu nombre en la DGT.
-- **Particular mecánico o aficionado.** En foros y en portales de segunda mano hay quien compra coches con motor roto para repararlos ellos mismos, sobre todo si el modelo es popular y la carrocería está intacta. Paga más que las dos opciones anteriores, pero puede tardar semanas y suele pedir regatear in situ.
+- **Comprador online de coches averiados:** cómodo porque recoge el coche. Pide la oferta por escrito antes de la visita.
+- **Particular con conocimientos de mecánica:** puede interesarle para repararlo o aprovechar piezas, sobre todo si el resto está sano.
+- **Desguace (CAT):** valora las piezas aprovechables y el peso. Compara siempre con otra oferta antes de decidir.
 
-Lo que *no* funciona: ponerlo en un portal de segunda mano al precio de un coche funcionando. Va a estar meses sin llamadas. Pon el precio asumiendo que el comprador paga la reparación más una prima de riesgo del 15-30 %, y escribe "motor averiado, se vende tal cual" en el título. Para saber la cuenta exacta, [cómo tasar un coche averiado](/blog/tasacion-coche-averiado.html).
+Descríbelo como "motor averiado" en el anuncio y en el contrato, y aporta el diagnóstico del taller. Para fijar el precio, usa el método de [tasar un coche averiado](/blog/tasacion-coche-averiado.html).
 
 ## Lo que necesitas antes de vender
 
@@ -116,7 +116,7 @@ Lo que *no* funciona: ponerlo en un portal de segunda mano al precio de un coche
 
 Y después de vender: **comunica la venta a la DGT** para dejar de ser responsable de multas e impuestos, y da de baja el seguro. Tienes todos los pasos en [papeles para vender un coche](/blog/papeles-vender-coche.html).
 
-Según cuál sea tu caso concreto, tienes la guía específica en [vender un coche que no arranca](/blog/vender-coche-que-no-arranca.html), [vender un coche sin ITV](/blog/vender-coche-sin-itv.html), [vender un coche con un golpe](/blog/vender-coche-con-golpe.html) o [cuánto paga un desguace](/blog/cuanto-paga-desguace-coche.html).
+Si tu caso es que le falta la inspección, sigue con [vender un coche sin ITV](/blog/vender-coche-sin-itv.html). Si ya no tiene arreglo, con [cuánto paga un desguace](/blog/cuanto-paga-desguace-coche.html).
 
 ## Preguntas frecuentes
 

@@ -4,8 +4,8 @@ titulo_seo: El coche echa humo por el escape: qué significa cada color
 categoria: coches
 resumen: El color del humo es el mejor diagnóstico gratuito que tiene un coche. Azul es aceite, blanco espeso es refrigerante y negro es exceso de combustible, y cada uno apunta a averías de precios muy distintos. Aquí tienes qué mirar, qué cuesta arreglar cada caso y cuándo hay que parar el coche.
 descripcion: Qué significa el humo azul, blanco o negro del escape, qué avería indica cada color, cuánto cuesta repararlo y cuándo es peligroso seguir conduciendo.
-fecha: 2026-12-09
-actualizado: 2026-12-09
+fecha: 2027-12-31
+actualizado: 2027-12-31
 icono: motor
 hero: El coche echa humo por el escape
 alt_imagen: Ilustración de un motor de coche con la etiqueta de coches
