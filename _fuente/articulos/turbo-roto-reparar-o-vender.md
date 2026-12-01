@@ -89,6 +89,8 @@ Un turbo que pierde mucho aceite puede llegar a hacer que el motor se "embale" q
 
 Haz la cuenta en la [calculadora de reparar o vender](/#calculadora), y si decides vender, mira [cuánto vale un coche averiado](/blog/tasacion-coche-averiado.html).
 
+Si lo que ves es humo por el escape, el color te dice bastante antes de abrir nada: [qué significa el humo azul, blanco o negro](/blog/coche-echa-humo-escape.html). Y si el coche pierde fuerza y entra en modo de emergencia, descarta antes la [válvula EGR](/blog/valvula-egr-limpiar-o-cambiar.html), que es mucho más barata.
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los síntomas de un turbo roto?

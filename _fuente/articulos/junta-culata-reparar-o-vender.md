@@ -90,6 +90,8 @@ Dos factores inclinan la balanza:
 
 Si no sabes cuánto vale tu coche, la [calculadora gratuita](/#calculadora) te lo estima. Y si decides venderlo, mira [cuánto vale un coche averiado](/blog/tasacion-coche-averiado.html) y [dónde venderlo](/blog/vender-coche-averiado.html).
 
+El humo blanco espeso es la señal más característica, pero no la única: tienes todos los colores y lo que indica cada uno en [el coche echa humo por el escape](/blog/coche-echa-humo-escape.html).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los síntomas de la junta de culata quemada?

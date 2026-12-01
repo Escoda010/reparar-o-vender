@@ -85,7 +85,7 @@ Si no sabes cuánto vale tu coche, la [calculadora gratuita](/#calculadora) lo e
 
 Entonces el cálculo cambia: hay que **sumar todos los presupuestos** pendientes (frenos, correa de distribución, neumáticos, ITV) y compararlos juntos con el valor del coche. Un embrague de 800 € en un coche de 3.000 € es razonable; un embrague de 800 € más una correa de 450 € más dos neumáticos de 200 € ya es otra conversación.
 
-Si la suma pasa del 50 % del valor, mira [cuánto vale un coche averiado](/blog/tasacion-coche-averiado.html) y [dónde venderlo](/blog/vender-coche-averiado.html).
+Si la suma pasa del 50 % del valor, mira [cuánto vale un coche averiado](/blog/tasacion-coche-averiado.html) y [dónde venderlo](/blog/vender-coche-averiado.html). Y si lo que quieres es revisar el presupuesto antes de decidir, tienes el desglose completo en [cuánto cuesta cambiar el embrague](/blog/cuanto-cuesta-cambiar-embrague.html).
 
 ## Cómo pagar menos por el embrague
 

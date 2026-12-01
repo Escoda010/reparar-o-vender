@@ -90,6 +90,8 @@ En la mayoría de los casos, una regeneración o una limpieza (80-500 €) compe
 
 Y piensa en tu uso: si el coche hace casi solo trayectos cortos por ciudad, el problema volverá. En ese caso, quizá sea el momento de plantearse un coche que se adapte mejor a ese uso. Haz la cuenta en la [calculadora de reparar o vender](/#calculadora).
 
+El FAP y la [válvula EGR](/blog/valvula-egr-limpiar-o-cambiar.html) suelen ensuciarse juntos y dan síntomas parecidos, así que conviene mirar las dos cosas antes de autorizar un presupuesto grande.
+
 ## Preguntas frecuentes
 
 ### ¿Cómo sé si el filtro de partículas está obstruido?

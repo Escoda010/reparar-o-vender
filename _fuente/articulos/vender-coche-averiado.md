@@ -116,6 +116,8 @@ Lo que *no* funciona: ponerlo en un portal de segunda mano al precio de un coche
 
 Y después de vender: **comunica la venta a la DGT** para dejar de ser responsable de multas e impuestos, y da de baja el seguro. Tienes todos los pasos en [papeles para vender un coche](/blog/papeles-vender-coche.html).
 
+Según cuál sea tu caso concreto, tienes la guía específica en [vender un coche que no arranca](/blog/vender-coche-que-no-arranca.html), [vender un coche sin ITV](/blog/vender-coche-sin-itv.html), [vender un coche con un golpe](/blog/vender-coche-con-golpe.html) o [cuánto paga un desguace](/blog/cuanto-paga-desguace-coche.html).
+
 ## Preguntas frecuentes
 
 ### ¿Dónde se vende mejor un coche averiado?

@@ -76,7 +76,7 @@ Lo que conviene saber:
 - **A un particular** le darás confianza si le entregas el informe de la ITV con los defectos detallados.
 - **Ponlo por escrito**: en el contrato, indica que el coche se vende con la ITV caducada o desfavorable y con los defectos que figuran en el informe. Es tu protección frente a reclamaciones posteriores.
 
-Tienes los trámites en [papeles para vender un coche](/blog/papeles-vender-coche.html) y cómo calcular su precio en [tasación de un coche averiado](/blog/tasacion-coche-averiado.html).
+Tienes los trámites en [papeles para vender un coche](/blog/papeles-vender-coche.html) y cómo calcular su precio en [tasación de un coche averiado](/blog/tasacion-coche-averiado.html). Si decides venderlo sin pasarla, mira antes [vender un coche sin ITV](/blog/vender-coche-sin-itv.html).
 
 ## Cómo no volver a suspender
 

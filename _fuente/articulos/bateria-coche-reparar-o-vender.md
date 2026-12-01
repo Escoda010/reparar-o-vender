@@ -85,6 +85,8 @@ Y si vas a vender el coche igualmente, **cámbiale la batería antes**: un coche
 
 Si el coche no arranca y no sabes si es la batería, tienes el resto de causas, por síntomas, en [el coche no arranca](/blog/coche-no-arranca-causas.html).
 
+Antes de cambiar la batería, descarta que el problema sea el que la recarga: tienes las señales en [alternador roto: síntomas y precio](/blog/alternador-roto-sintomas.html).
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta cambiar la batería del coche?

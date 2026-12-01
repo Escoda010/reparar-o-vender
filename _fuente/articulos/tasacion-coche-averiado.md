@@ -119,6 +119,8 @@ Solo compensa si la reparación **sube el precio de venta más de lo que cuesta*
 
 Con averías caras casi nunca compensa: si reparas un motor por 3.000 €, rara vez recuperas esos 3.000 € en el precio de venta, y además asumes tú el riesgo de que aparezca otra avería durante la reparación.
 
+Para comparar el presupuesto del taller con lo que vale tu coche, tienes la referencia de precios en [cuánto cuesta arreglar cada avería](/blog/cuanto-cuesta-arreglar-coche-averiado.html).
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto vale un coche averiado?
