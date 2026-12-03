@@ -2,16 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://repararovender.es/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <image:image><image:loc>https://repararovender.es/assets/img/portada.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://repararovender.es/blog/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://repararovender.es/blog/coches/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://repararovender.es/blog/electrodomesticos/</loc>
@@ -103,6 +103,11 @@
     <loc>https://repararovender.es/blog/siniestro-total-que-hacer.html</loc>
     <lastmod>2026-11-05</lastmod>
     <image:image><image:loc>https://repararovender.es/assets/img/siniestro-total-que-hacer.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://repararovender.es/blog/vender-coche-sin-itv.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <image:image><image:loc>https://repararovender.es/assets/img/vender-coche-sin-itv.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://repararovender.es/blog/cuando-reparar-y-cuando-cambiar.html</loc>
