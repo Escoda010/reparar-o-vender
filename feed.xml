@@ -6,7 +6,16 @@
   <atom:link href="https://repararovender.es/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Averías del coche y de la casa: síntomas, precios en España y cuándo compensa reparar, cambiar o vender.</description>
   <language>es-es</language>
-  <lastBuildDate>Thu, 03 Dec 2026 07:00:00 +0200</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 07:00:00 +0200</lastBuildDate>
+  <item>
+    <title>Cuánto cuesta cambiar el embrague y cómo revisar el presupuesto</title>
+    <link>https://repararovender.es/blog/cuanto-cuesta-cambiar-embrague.html</link>
+    <guid isPermaLink="true">https://repararovender.es/blog/cuanto-cuesta-cambiar-embrague.html</guid>
+    <pubDate>Fri, 04 Dec 2026 07:00:00 +0200</pubDate>
+    <category>Coches</category>
+    <description>Entre 500 y 700 € en un utilitario y de 900 a 1.200 € con volante bimasa, según las fuentes que hemos consultado. Por qué varía tanto y qué preguntar al taller.</description>
+    <enclosure url="https://repararovender.es/assets/img/cuanto-cuesta-cambiar-embrague.jpg" length="55846" type="image/jpeg"/>
+  </item>
   <item>
     <title>Vender un coche sin ITV o con la ITV caducada</title>
     <link>https://repararovender.es/blog/vender-coche-sin-itv.html</link>
@@ -267,15 +276,6 @@
     <category>Electrodomésticos</category>
     <description>La placa pita, muestra una U o una raya parpadeante y se apaga a los pocos segundos. Antes de pensar en una avería, hay que descartar el recipiente y la ventilación, que explican la mayoría de los casos.</description>
     <enclosure url="https://repararovender.es/assets/img/vitroceramica-induccion-no-detecta.jpg" length="53852" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Vender en Wallapop: guía completa y errores que te cuestan dinero</title>
-    <link>https://repararovender.es/blog/vender-en-wallapop-guia.html</link>
-    <guid isPermaLink="true">https://repararovender.es/blog/vender-en-wallapop-guia.html</guid>
-    <pubDate>Wed, 07 Oct 2026 07:00:00 +0200</pubDate>
-    <category>Vender de segunda mano</category>
-    <description>En Wallapop compiten miles de anuncios del mismo producto. Los que se venden rápido no son los más baratos: son los que tienen mejor título, mejores fotos y una descripción que responde a las preguntas antes de que las hagan. Así se hace, y así se evitan las estafas.</description>
-    <enclosure url="https://repararovender.es/assets/img/vender-en-wallapop-guia.jpg" length="44592" type="image/jpeg"/>
   </item>
 </channel>
 </rss>
