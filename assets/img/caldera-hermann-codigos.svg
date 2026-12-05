@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 839" width="1200" height="839" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Caldera Hermann bloqueada: qué hacer según el código">
+<rect width="1200" height="839" fill="#f6f7f9"/>
+<rect width="1200" height="10" fill="#b8285a"/>
+<text x="40" y="70" font-size="38" font-weight="700" fill="#14181f">Caldera Hermann bloqueada: qué hacer según el código</text>
+<rect x="802" y="130" width="357" height="619" fill="#fff" stroke="#dde1e7" stroke-width="2"/>
+<rect x="421" y="130" width="357" height="619" fill="#fff" stroke="#dde1e7" stroke-width="2"/>
+<rect x="40" y="130" width="357" height="619" fill="#fff" stroke="#dde1e7" stroke-width="2"/>
+<rect x="40" y="130" width="357" height="56" fill="#1f7a3f"/>
+<text x="58" y="167" font-size="24" font-weight="700" fill="#fff">Lo puedes resolver tú</text>
+<text x="58" y="238" font-size="30" font-weight="700" fill="#1f7a3f">F.22</text>
+<text x="58" y="270" font-size="20" fill="#14181f">Falta de agua: rellena el</text>
+<text x="58" y="297" font-size="20" fill="#14181f">circuito. Si baja a menudo,</text>
+<text x="58" y="324" font-size="20" fill="#14181f">avisa al instalador.</text>
+<rect x="421" y="130" width="357" height="56" fill="#9a6416"/>
+<text x="439" y="167" font-size="24" font-weight="700" fill="#fff">Rearma, con límite</text>
+<text x="439" y="238" font-size="30" font-weight="700" fill="#9a6416">F.28</text>
+<text x="439" y="270" font-size="20" fill="#14181f">No enciende tras 5 intentos.</text>
+<text x="439" y="297" font-size="20" fill="#14181f">Mira que la llave del gas esté</text>
+<text x="439" y="324" font-size="20" fill="#14181f">abierta y pulsa la tecla de</text>
+<text x="439" y="351" font-size="20" fill="#14181f">averías.</text>
+<text x="439" y="404" font-size="30" font-weight="700" fill="#9a6416">Límite</text>
+<text x="439" y="436" font-size="20" fill="#14181f">Si sigue tras 3 intentos</text>
+<text x="439" y="463" font-size="20" fill="#14181f">manuales, técnico.</text>
+<rect x="802" y="130" width="357" height="56" fill="#b42318"/>
+<text x="820" y="167" font-size="24" font-weight="700" fill="#fff">Llama al técnico</text>
+<text x="820" y="238" font-size="30" font-weight="700" fill="#b42318">F.20</text>
+<text x="820" y="270" font-size="20" fill="#14181f">Sobrecalentamiento</text>
+<text x="820" y="323" font-size="30" font-weight="700" fill="#b42318">F.27</text>
+<text x="820" y="355" font-size="20" fill="#14181f">Error en la detección de llama</text>
+<text x="820" y="408" font-size="30" font-weight="700" fill="#b42318">F.29</text>
+<text x="820" y="440" font-size="20" fill="#14181f">Pérdida de llama</text>
+<text x="820" y="493" font-size="30" font-weight="700" fill="#b42318">F.32</text>
+<text x="820" y="525" font-size="20" fill="#14181f">Ventilador</text>
+<text x="820" y="578" font-size="30" font-weight="700" fill="#b42318">F.75</text>
+<text x="820" y="610" font-size="20" fill="#14181f">Sensor de presión</text>
+<text x="820" y="663" font-size="30" font-weight="700" fill="#b42318">F.83</text>
+<text x="820" y="695" font-size="20" fill="#14181f">No sube la temperatura al</text>
+<text x="820" y="722" font-size="20" fill="#14181f">encender</text>
+<text x="40" y="805" font-size="18" fill="#5f6675">Fuente: manuales de la Hermann Micraplus Condens (usuario e instalación)</text>
+<text x="1160" y="805" font-size="18" font-weight="700" fill="#b8285a" text-anchor="end">repararovender.es</text>
+</svg>

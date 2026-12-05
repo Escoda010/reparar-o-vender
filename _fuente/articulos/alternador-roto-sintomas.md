@@ -4,7 +4,7 @@ titulo_seo: Alternador roto: síntomas, precio y diferencia con batería
 categoria: coches
 resumen: Si el testigo de la batería se enciende con el motor en marcha, mira el sistema de carga antes de comprar una batería. Síntomas y precios publicados.
 descripcion: Síntomas de un alternador roto, cómo distinguirlo de una batería gastada y precios publicados de cambiarlo, nuevo o remanufacturado.
-fecha: 2026-12-11
+fecha: 2027-12-31
 actualizado: 2026-12-11
 icono: bateria
 hero: Alternador roto

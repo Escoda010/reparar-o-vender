@@ -4,7 +4,7 @@ titulo_seo: Cuánto paga un desguace por un coche y cómo darlo de baja
 categoria: coches
 resumen: RACE sitúa el pago entre unos 50 € y unos 800 €, según el estado. Qué influye, qué documentos te piden y qué papeles debes llevarte.
 descripcion: Cuánto paga un desguace por un coche según RACE, qué influye en el precio, qué documentos pide el centro autorizado y qué papeles debes llevarte.
-fecha: 2026-12-09
+fecha: 2027-12-31
 actualizado: 2026-12-09
 icono: reciclar
 hero: Cuánto paga un desguace

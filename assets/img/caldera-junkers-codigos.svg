@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 808" width="1200" height="808" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Caldera Junkers con avería: qué hacer según el código">
+<rect width="1200" height="808" fill="#f6f7f9"/>
+<rect width="1200" height="10" fill="#b8285a"/>
+<text x="40" y="70" font-size="38" font-weight="700" fill="#14181f">Caldera Junkers con avería: qué hacer según el código</text>
+<rect x="802" y="130" width="357" height="588" fill="#fff" stroke="#dde1e7" stroke-width="2"/>
+<rect x="421" y="130" width="357" height="588" fill="#fff" stroke="#dde1e7" stroke-width="2"/>
+<rect x="40" y="130" width="357" height="588" fill="#fff" stroke="#dde1e7" stroke-width="2"/>
+<rect x="40" y="130" width="357" height="56" fill="#1f7a3f"/>
+<text x="58" y="167" font-size="24" font-weight="700" fill="#fff">Lo puedes resolver tú</text>
+<text x="58" y="238" font-size="30" font-weight="700" fill="#1f7a3f">Presión</text>
+<text x="58" y="270" font-size="20" fill="#14181f">Normal entre 1 y 2 bar. Si está</text>
+<text x="58" y="297" font-size="20" fill="#14181f">por debajo, rellena con la</text>
+<text x="58" y="324" font-size="20" fill="#14181f">llave de llenado.</text>
+<rect x="421" y="130" width="357" height="56" fill="#9a6416"/>
+<text x="439" y="167" font-size="24" font-weight="700" fill="#fff">Rearma, con límite</text>
+<text x="439" y="238" font-size="30" font-weight="700" fill="#9a6416">EA</text>
+<text x="439" y="270" font-size="20" fill="#14181f">No detecta llama al encender.</text>
+<text x="439" y="297" font-size="20" fill="#14181f">Comprueba que la llave del gas</text>
+<text x="439" y="324" font-size="20" fill="#14181f">esté abierta y pulsa reset.</text>
+<text x="439" y="377" font-size="30" font-weight="700" fill="#9a6416">E9</text>
+<text x="439" y="409" font-size="20" fill="#14181f">Sobrecalentamiento. Revisa la</text>
+<text x="439" y="436" font-size="20" fill="#14181f">presión, rellena si falta y</text>
+<text x="439" y="463" font-size="20" fill="#14181f">pulsa reset 3 s.</text>
+<text x="439" y="516" font-size="30" font-weight="700" fill="#9a6416">Límite</text>
+<text x="439" y="548" font-size="20" fill="#14181f">Si vuelve, servicio técnico.</text>
+<rect x="802" y="130" width="357" height="56" fill="#b42318"/>
+<text x="820" y="167" font-size="24" font-weight="700" fill="#fff">Llama al técnico</text>
+<text x="820" y="238" font-size="30" font-weight="700" fill="#b42318">C6</text>
+<text x="820" y="270" font-size="20" fill="#14181f">El ventilador no arranca</text>
+<text x="820" y="323" font-size="30" font-weight="700" fill="#b42318">E2</text>
+<text x="820" y="355" font-size="20" fill="#14181f">Sensor de temperatura de</text>
+<text x="820" y="382" font-size="20" fill="#14181f">primario</text>
+<text x="820" y="435" font-size="30" font-weight="700" fill="#b42318">A7</text>
+<text x="820" y="467" font-size="20" fill="#14181f">Sensor de agua caliente</text>
+<text x="820" y="520" font-size="30" font-weight="700" fill="#b42318">F7</text>
+<text x="820" y="552" font-size="20" fill="#14181f">Detecta llama con la caldera</text>
+<text x="820" y="579" font-size="20" fill="#14181f">apagada</text>
+<text x="820" y="632" font-size="30" font-weight="700" fill="#b42318">d3</text>
+<text x="820" y="664" font-size="20" fill="#14181f">Bloqueo por termostato o</text>
+<text x="820" y="691" font-size="20" fill="#14181f">accesorio externo</text>
+<text x="40" y="774" font-size="18" fill="#5f6675">Fuente: manuales de usuario Cerapur y manual técnico Cerapur Smart ZWB 28-3C</text>
+<text x="1160" y="774" font-size="18" font-weight="700" fill="#b8285a" text-anchor="end">repararovender.es</text>
+</svg>

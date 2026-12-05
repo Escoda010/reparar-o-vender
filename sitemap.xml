@@ -2,12 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://repararovender.es/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://repararovender.es/assets/img/portada.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://repararovender.es/blog/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://repararovender.es/blog/coches/</loc>
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://repararovender.es/blog/hogar/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://repararovender.es/blog/vender/</loc>
@@ -251,7 +251,7 @@
   </url>
   <url>
     <loc>https://repararovender.es/blog/caldera-se-bloquea.html</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://repararovender.es/assets/img/caldera-se-bloquea.jpg</image:loc></image:image>
   </url>
   <url>
@@ -308,6 +308,11 @@
     <loc>https://repararovender.es/blog/poner-a-punto-bici-vieja.html</loc>
     <lastmod>2026-11-13</lastmod>
     <image:image><image:loc>https://repararovender.es/assets/img/poner-a-punto-bici-vieja.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://repararovender.es/blog/caldera-hermann-bloqueada.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://repararovender.es/assets/img/caldera-hermann-bloqueada.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://repararovender.es/blog/donde-vender-cada-cosa.html</loc>

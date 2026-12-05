@@ -5,7 +5,7 @@ categoria: hogar
 resumen: La caldera se ha parado, muestra un código y no hay agua caliente. Hay cuatro comprobaciones seguras que resuelven buena parte de los casos sin abrir nada; el resto es trabajo de un técnico habilitado. Te explicamos cuáles son y cuánto cuesta cada avería.
 descripcion: Por qué se bloquea la caldera: presión baja, encendido, condensados o gas. Qué puedes comprobar tú, qué significan los códigos y cuánto cuesta.
 fecha: 2026-10-07
-actualizado: 2026-10-07
+actualizado: 2026-12-05
 icono: caldera
 hero: La caldera se bloquea
 alt_imagen: Ilustración de una caldera de gas
@@ -67,7 +67,13 @@ Cada marca usa sus propios códigos, así que lo primero es **buscar el tuyo en 
 | Sensores o sondas | Una sonda de temperatura da valores imposibles | No. Técnico |
 | Condensados | El agua de condensación no se evacua | Revisa el tubo. Si sigue, técnico |
 
-Algunos ejemplos frecuentes: en muchas calderas Vaillant y Saunier Duval, **F28** indica fallo de encendido y **F22** presión baja; en Baxi, **E133** suele ser fallo de encendido o de gas; en Ferroli, **A01** es ausencia de llama. Contrasta siempre con el manual de tu modelo concreto, porque los códigos cambian entre series.
+Contrasta siempre con el manual de tu modelo concreto, porque los códigos cambian entre series. Tenemos guías por marca hechas con los manuales oficiales, con lo que significa cada código y lo que puedes hacer tú:
+
+- [Hermann](/blog/caldera-hermann-bloqueada.html): F.22 es falta de agua y F.28, encendido fallido.
+- [Junkers](/blog/caldera-junkers-codigos-error.html): EA es que no detecta llama y E9, sobrecalentamiento.
+- [Vaillant](/blog/caldera-vaillant-codigos-error.html): F.22 o F.022 es presión baja y F.28, sin llama al encender.
+- [Saunier Duval](/blog/caldera-saunier-duval-codigos-error.html): F.22 es falta de agua y F.28, tres encendidos fallidos.
+- [Baxi](/blog/caldera-baxi-codigos-error.html): E118 es presión baja y E133, falta de encendido.
 
 ## Cuánto cuesta reparar una caldera
 

@@ -320,3 +320,6 @@ tbody tr:nth-child(even) td{background:#f7f8fa;}
   html{scroll-behavior:auto;}
   *{transition:none!important;}
 }
+.figura-art{margin:1.6rem 0;}
+.figura-art img{height:auto;border:1px solid var(--linea);}
+.figura-art figcaption{font-size:.9rem;color:var(--gris);margin-top:.45rem;}

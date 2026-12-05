@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 862" width="1200" height="862" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Caldera Vaillant: qué hacer según el código">
+<rect width="1200" height="862" fill="#f6f7f9"/>
+<rect width="1200" height="10" fill="#b8285a"/>
+<text x="40" y="70" font-size="38" font-weight="700" fill="#14181f">Caldera Vaillant: qué hacer según el código</text>
+<rect x="802" y="130" width="357" height="642" fill="#fff" stroke="#dde1e7" stroke-width="2"/>
+<rect x="421" y="130" width="357" height="642" fill="#fff" stroke="#dde1e7" stroke-width="2"/>
+<rect x="40" y="130" width="357" height="642" fill="#fff" stroke="#dde1e7" stroke-width="2"/>
+<rect x="40" y="130" width="357" height="56" fill="#1f7a3f"/>
+<text x="58" y="167" font-size="24" font-weight="700" fill="#fff">Lo puedes resolver tú</text>
+<text x="58" y="238" font-size="30" font-weight="700" fill="#1f7a3f">F.22</text>
+<text x="58" y="270" font-size="20" fill="#14181f">Presión del agua baja: rellena</text>
+<text x="58" y="297" font-size="20" fill="#14181f">hasta la presión de servicio</text>
+<text x="58" y="324" font-size="20" fill="#14181f">(1-2 bar en la ecoTEC</text>
+<text x="58" y="351" font-size="20" fill="#14181f">exclusive).</text>
+<rect x="421" y="130" width="357" height="56" fill="#9a6416"/>
+<text x="439" y="167" font-size="24" font-weight="700" fill="#fff">Comprueba y rearma</text>
+<text x="439" y="238" font-size="30" font-weight="700" fill="#9a6416">F.28</text>
+<text x="439" y="270" font-size="20" fill="#14181f">No hay llama al encender. Mira</text>
+<text x="439" y="297" font-size="20" fill="#14181f">la llave del gas y si funcionan</text>
+<text x="439" y="324" font-size="20" fill="#14181f">otros aparatos de gas.</text>
+<text x="439" y="377" font-size="30" font-weight="700" fill="#9a6416">F.29</text>
+<text x="439" y="409" font-size="20" fill="#14181f">Se pierde la llama. Mira</text>
+<text x="439" y="436" font-size="20" fill="#14181f">también el tubo de condensados</text>
+<text x="439" y="463" font-size="20" fill="#14181f">por si se ha helado.</text>
+<rect x="802" y="130" width="357" height="56" fill="#b42318"/>
+<text x="820" y="167" font-size="24" font-weight="700" fill="#fff">Llama al técnico</text>
+<text x="820" y="238" font-size="30" font-weight="700" fill="#b42318">F.20</text>
+<text x="820" y="270" font-size="20" fill="#14181f">Limitador de temperatura de</text>
+<text x="820" y="297" font-size="20" fill="#14181f">seguridad</text>
+<text x="820" y="350" font-size="30" font-weight="700" fill="#b42318">F.27</text>
+<text x="820" y="382" font-size="20" fill="#14181f">Señal de llama con el quemador</text>
+<text x="820" y="409" font-size="20" fill="#14181f">apagado</text>
+<text x="820" y="462" font-size="30" font-weight="700" fill="#b42318">F.32</text>
+<text x="820" y="494" font-size="20" fill="#14181f">Velocidad del ventilador fuera</text>
+<text x="820" y="521" font-size="20" fill="#14181f">de tolerancia</text>
+<text x="820" y="574" font-size="30" font-weight="700" fill="#b42318">F.75</text>
+<text x="820" y="606" font-size="20" fill="#14181f">La presión no sube al arrancar</text>
+<text x="820" y="633" font-size="20" fill="#14181f">la bomba</text>
+<text x="820" y="686" font-size="30" font-weight="700" fill="#b42318">F.83</text>
+<text x="820" y="718" font-size="20" fill="#14181f">No sube la temperatura al</text>
+<text x="820" y="745" font-size="20" fill="#14181f">encender</text>
+<text x="40" y="828" font-size="18" fill="#5f6675">Fuente: manual de instalación ecoTEC exclusive (Vaillant España) y Vaillant UK</text>
+<text x="1160" y="828" font-size="18" font-weight="700" fill="#b8285a" text-anchor="end">repararovender.es</text>
+</svg>

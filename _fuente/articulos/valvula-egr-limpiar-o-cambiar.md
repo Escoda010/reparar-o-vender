@@ -4,7 +4,7 @@ titulo_seo: Válvula EGR: limpiar o cambiar, precios y síntomas
 categoria: coches
 resumen: Limpiarla cuesta 100-300 € y cambiarla 130-800 €, según las fuentes consultadas. Cómo decidir y qué pedir al taller.
 descripcion: Válvula EGR sucia o averiada: síntomas, precios publicados de limpiarla o cambiarla y qué pedir al taller antes de aceptar el presupuesto.
-fecha: 2026-12-10
+fecha: 2027-12-31
 actualizado: 2026-12-10
 icono: motor
 hero: Válvula EGR sucia

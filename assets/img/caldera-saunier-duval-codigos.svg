@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 893" width="1200" height="893" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Caldera Saunier Duval: qué hacer según el código">
+<rect width="1200" height="893" fill="#f6f7f9"/>
+<rect width="1200" height="10" fill="#b8285a"/>
+<text x="40" y="70" font-size="38" font-weight="700" fill="#14181f">Caldera Saunier Duval: qué hacer según el código</text>
+<rect x="802" y="130" width="357" height="673" fill="#fff" stroke="#dde1e7" stroke-width="2"/>
+<rect x="421" y="130" width="357" height="673" fill="#fff" stroke="#dde1e7" stroke-width="2"/>
+<rect x="40" y="130" width="357" height="673" fill="#fff" stroke="#dde1e7" stroke-width="2"/>
+<rect x="40" y="130" width="357" height="56" fill="#1f7a3f"/>
+<text x="58" y="167" font-size="24" font-weight="700" fill="#fff">Lo puedes resolver tú</text>
+<text x="58" y="238" font-size="30" font-weight="700" fill="#1f7a3f">F.22</text>
+<text x="58" y="270" font-size="20" fill="#14181f">Falta de agua: rellena hasta</text>
+<text x="58" y="297" font-size="20" fill="#14181f">1-1,5 bar. Si baja a menudo,</text>
+<text x="58" y="324" font-size="20" fill="#14181f">instalador.</text>
+<rect x="421" y="130" width="357" height="56" fill="#9a6416"/>
+<text x="439" y="167" font-size="24" font-weight="700" fill="#fff">Rearma, con límite</text>
+<text x="439" y="238" font-size="30" font-weight="700" fill="#9a6416">F.28</text>
+<text x="439" y="270" font-size="20" fill="#14181f">Tres encendidos fallidos</text>
+<text x="439" y="297" font-size="20" fill="#14181f">seguidos. Mira las llaves del</text>
+<text x="439" y="324" font-size="20" fill="#14181f">gas y pulsa reset.</text>
+<text x="439" y="377" font-size="30" font-weight="700" fill="#9a6416">Reset</text>
+<text x="439" y="409" font-size="20" fill="#14181f">Pulsa la tecla y espera cinco</text>
+<text x="439" y="436" font-size="20" fill="#14181f">segundos. Si persiste,</text>
+<text x="439" y="463" font-size="20" fill="#14181f">instalador.</text>
+<rect x="802" y="130" width="357" height="56" fill="#b42318"/>
+<text x="820" y="167" font-size="24" font-weight="700" fill="#fff">Llama al técnico</text>
+<text x="820" y="238" font-size="30" font-weight="700" fill="#b42318">F.20</text>
+<text x="820" y="270" font-size="20" fill="#14181f">Limitador de temperatura</text>
+<text x="820" y="323" font-size="30" font-weight="700" fill="#b42318">F.23</text>
+<text x="820" y="355" font-size="20" fill="#14181f">Variación de temperatura</text>
+<text x="820" y="382" font-size="20" fill="#14181f">excesiva</text>
+<text x="820" y="435" font-size="30" font-weight="700" fill="#b42318">F.24</text>
+<text x="820" y="467" font-size="20" fill="#14181f">Aumento de temperatura</text>
+<text x="820" y="494" font-size="20" fill="#14181f">demasiado rápido</text>
+<text x="820" y="547" font-size="30" font-weight="700" fill="#b42318">F.26</text>
+<text x="820" y="579" font-size="20" fill="#14181f">Válvula de gas sin función</text>
+<text x="820" y="632" font-size="30" font-weight="700" fill="#b42318">F.27</text>
+<text x="820" y="664" font-size="20" fill="#14181f">Detección de llama incorrecta</text>
+<text x="820" y="717" font-size="30" font-weight="700" fill="#b42318">F.29</text>
+<text x="820" y="749" font-size="20" fill="#14181f">Fallos de encendido en</text>
+<text x="820" y="776" font-size="20" fill="#14181f">funcionamiento</text>
+<text x="40" y="859" font-size="18" fill="#5f6675">Fuente: manuales Semia Condens, Duomax Condens y Thema Condens (Saunier Duval España)</text>
+<text x="1160" y="859" font-size="18" font-weight="700" fill="#b8285a" text-anchor="end">repararovender.es</text>
+</svg>

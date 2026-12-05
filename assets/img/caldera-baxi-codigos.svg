@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 781" width="1200" height="781" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Caldera Baxi bloqueada: qué hacer según el código">
+<rect width="1200" height="781" fill="#f6f7f9"/>
+<rect width="1200" height="10" fill="#b8285a"/>
+<text x="40" y="70" font-size="38" font-weight="700" fill="#14181f">Caldera Baxi bloqueada: qué hacer según el código</text>
+<rect x="802" y="130" width="357" height="561" fill="#fff" stroke="#dde1e7" stroke-width="2"/>
+<rect x="421" y="130" width="357" height="561" fill="#fff" stroke="#dde1e7" stroke-width="2"/>
+<rect x="40" y="130" width="357" height="561" fill="#fff" stroke="#dde1e7" stroke-width="2"/>
+<rect x="40" y="130" width="357" height="56" fill="#1f7a3f"/>
+<text x="58" y="167" font-size="24" font-weight="700" fill="#fff">Lo puedes resolver tú</text>
+<text x="58" y="238" font-size="30" font-weight="700" fill="#1f7a3f">E118</text>
+<text x="58" y="270" font-size="20" fill="#14181f">Presión baja: rellena hasta</text>
+<text x="58" y="297" font-size="20" fill="#14181f">1-1,5 bar con la instalación</text>
+<text x="58" y="324" font-size="20" fill="#14181f">fría.</text>
+<text x="58" y="377" font-size="30" font-weight="700" fill="#1f7a3f">H.02.07</text>
+<text x="58" y="409" font-size="20" fill="#14181f">Lo mismo en las Baxi con</text>
+<text x="58" y="436" font-size="20" fill="#14181f">códigos nuevos.</text>
+<rect x="421" y="130" width="357" height="56" fill="#9a6416"/>
+<text x="439" y="167" font-size="24" font-weight="700" fill="#fff">Rearma, con límite</text>
+<text x="439" y="238" font-size="30" font-weight="700" fill="#9a6416">E133</text>
+<text x="439" y="270" font-size="20" fill="#14181f">Falta de encendido. Comprueba</text>
+<text x="439" y="297" font-size="20" fill="#14181f">el gas y mantén pulsado el</text>
+<text x="439" y="324" font-size="20" fill="#14181f">rearme 2 s.</text>
+<text x="439" y="377" font-size="30" font-weight="700" fill="#9a6416">Límite</text>
+<text x="439" y="409" font-size="20" fill="#14181f">5 rearmes seguidos y la caldera</text>
+<text x="439" y="436" font-size="20" fill="#14181f">se bloquea 15 minutos.</text>
+<rect x="802" y="130" width="357" height="56" fill="#b42318"/>
+<text x="820" y="167" font-size="24" font-weight="700" fill="#fff">Llama al técnico</text>
+<text x="820" y="238" font-size="30" font-weight="700" fill="#b42318">E110</text>
+<text x="820" y="270" font-size="20" fill="#14181f">Termostato de seguridad por</text>
+<text x="820" y="297" font-size="20" fill="#14181f">sobretemperatura</text>
+<text x="820" y="350" font-size="30" font-weight="700" fill="#b42318">E117</text>
+<text x="820" y="382" font-size="20" fill="#14181f">Presión demasiado alta (más de</text>
+<text x="820" y="409" font-size="20" fill="#14181f">2,7 bar)</text>
+<text x="820" y="462" font-size="30" font-weight="700" fill="#b42318">E125</text>
+<text x="820" y="494" font-size="20" fill="#14181f">Falta de circulación</text>
+<text x="820" y="547" font-size="30" font-weight="700" fill="#b42318">E160</text>
+<text x="820" y="579" font-size="20" fill="#14181f">Funcionamiento del ventilador</text>
+<text x="820" y="632" font-size="30" font-weight="700" fill="#b42318">Repetido</text>
+<text x="820" y="664" font-size="20" fill="#14181f">Cualquier código que vuelva</text>
+<text x="40" y="747" font-size="18" fill="#5f6675">Fuente: manuales de usuario Baxi Platinum Compact ECO y Neodens Lite</text>
+<text x="1160" y="747" font-size="18" font-weight="700" fill="#b8285a" text-anchor="end">repararovender.es</text>
+</svg>
