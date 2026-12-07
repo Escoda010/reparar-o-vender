@@ -75,6 +75,7 @@
 - [Muebles hinchados, rotos o descolgados: cuándo se arreglan y cuándo no](https://repararovender.es/blog/muebles-aglomerado-hinchados.html): El bajo del fregadero hinchado por el agua, una puerta de armario descolgada, un cajón que no corre, un tornillo que ya no agarra. Algunos de estos daños tienen un arreglo de 5 € y otros no tienen arreglo de verdad. Te explicamos cuáles son cuáles.
 - [Poner a punto una bici vieja: qué revisar, qué cambiar y cuánto cuesta](https://repararovender.es/blog/poner-a-punto-bici-vieja.html): Esa bici que lleva años en el trastero casi siempre vuelve a rodar con unos neumáticos, cables y pastillas nuevas, una limpieza y algo de grasa. Te explicamos qué revisar, qué puedes hacer tú, qué cuesta en un taller y cuándo no compensa.
 - [Caldera Hermann bloqueada: qué significa cada código y qué puedes hacer tú](https://repararovender.es/blog/caldera-hermann-bloqueada.html): Tu caldera Hermann se ha parado y en la pantalla aparece una F seguida de un número. Con el manual oficial delante, te explicamos qué indica cada código, los dos que puedes resolver tú y cuándo toca llamar al técnico.
+- [Caldera Junkers con avería: qué significan EA, E9, C6 y cómo rearmarla](https://repararovender.es/blog/caldera-junkers-codigos-error.html): La caldera Junkers pita, se enciende la luz de servicio y la pantalla muestra EA, E9 o C6. Con los manuales oficiales de la Cerapur, te explicamos qué significa cada código, cuándo basta con la tecla reset y cuándo hay que llamar.
 
 ## Vender de segunda mano
 

@@ -6,7 +6,16 @@
   <atom:link href="https://repararovender.es/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Averías del coche y de la casa: síntomas, precios en España y cuándo compensa reparar, cambiar o vender.</description>
   <language>es-es</language>
-  <lastBuildDate>Sat, 05 Dec 2026 07:00:00 +0200</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 07:00:00 +0200</lastBuildDate>
+  <item>
+    <title>Caldera Junkers con avería: qué significan EA, E9, C6 y cómo rearmarla</title>
+    <link>https://repararovender.es/blog/caldera-junkers-codigos-error.html</link>
+    <guid isPermaLink="true">https://repararovender.es/blog/caldera-junkers-codigos-error.html</guid>
+    <pubDate>Mon, 07 Dec 2026 07:00:00 +0200</pubDate>
+    <category>Hogar y bricolaje</category>
+    <description>La caldera Junkers pita, se enciende la luz de servicio y la pantalla muestra EA, E9 o C6. Con los manuales oficiales de la Cerapur, te explicamos qué significa cada código, cuándo basta con la tecla reset y cuándo hay que llamar.</description>
+    <enclosure url="https://repararovender.es/assets/img/caldera-junkers-codigos-error.jpg" length="49073" type="image/jpeg"/>
+  </item>
   <item>
     <title>Caldera Hermann bloqueada: qué significa cada código y qué puedes hacer tú</title>
     <link>https://repararovender.es/blog/caldera-hermann-bloqueada.html</link>
@@ -267,15 +276,6 @@
     <category>Coches</category>
     <description>Rasca al meter las marchas, hace ruido en punto muerto o la automática da tirones. Una caja de cambios puede costar 300 € o 4.000 €, según sea manual o automática y según qué pieza haya fallado. Te explicamos cómo distinguirlo y cuándo compensa.</description>
     <enclosure url="https://repararovender.es/assets/img/caja-cambios-averiada.jpg" length="49656" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Fotos que venden: cómo fotografiar lo que vendes con el móvil</title>
-    <link>https://repararovender.es/blog/fotos-que-venden.html</link>
-    <guid isPermaLink="true">https://repararovender.es/blog/fotos-que-venden.html</guid>
-    <pubDate>Thu, 08 Oct 2026 07:00:00 +0200</pubDate>
-    <category>Vender de segunda mano</category>
-    <description>En segunda mano, la foto decide si alguien entra en tu anuncio o pasa de largo. No necesitas cámara ni estudio: con el móvil, una ventana y cinco minutos de preparación puedes tener fotos mejores que el 90 % de los anuncios.</description>
-    <enclosure url="https://repararovender.es/assets/img/fotos-que-venden.jpg" length="43535" type="image/jpeg"/>
   </item>
 </channel>
 </rss>
