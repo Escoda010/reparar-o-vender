@@ -6,7 +6,16 @@
   <atom:link href="https://repararovender.es/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Averías del coche y de la casa: síntomas, precios en España y cuándo compensa reparar, cambiar o vender.</description>
   <language>es-es</language>
-  <lastBuildDate>Mon, 07 Dec 2026 07:00:00 +0200</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:00:00 +0200</lastBuildDate>
+  <item>
+    <title>Caldera Vaillant: qué significan F.22, F.28 y F.29 y qué puedes hacer tú</title>
+    <link>https://repararovender.es/blog/caldera-vaillant-codigos-error.html</link>
+    <guid isPermaLink="true">https://repararovender.es/blog/caldera-vaillant-codigos-error.html</guid>
+    <pubDate>Tue, 08 Dec 2026 07:00:00 +0200</pubDate>
+    <category>Hogar y bricolaje</category>
+    <description>Tu Vaillant muestra un código F y no calienta. Con el manual oficial de Vaillant España y la guía de averías de Vaillant, te explicamos qué indica cada código, cuáles puedes resolver tú y por qué en las calderas nuevas aparecen con tres cifras.</description>
+    <enclosure url="https://repararovender.es/assets/img/caldera-vaillant-codigos-error.jpg" length="49346" type="image/jpeg"/>
+  </item>
   <item>
     <title>Caldera Junkers con avería: qué significan EA, E9, C6 y cómo rearmarla</title>
     <link>https://repararovender.es/blog/caldera-junkers-codigos-error.html</link>
@@ -267,15 +276,6 @@
     <category>Hogar y bricolaje</category>
     <description>Echa aire, pero templado. Antes de pagar una recarga de gas, revisa tres cosas que explican muchísimos casos: los filtros, el modo y la unidad exterior. Si no es nada de eso, te contamos qué puede ser y cuánto cuesta.</description>
     <enclosure url="https://repararovender.es/assets/img/aire-acondicionado-no-enfria.jpg" length="47790" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Caja de cambios averiada: síntomas, precios y si reparar o vender el coche</title>
-    <link>https://repararovender.es/blog/caja-cambios-averiada.html</link>
-    <guid isPermaLink="true">https://repararovender.es/blog/caja-cambios-averiada.html</guid>
-    <pubDate>Fri, 09 Oct 2026 07:00:00 +0200</pubDate>
-    <category>Coches</category>
-    <description>Rasca al meter las marchas, hace ruido en punto muerto o la automática da tirones. Una caja de cambios puede costar 300 € o 4.000 €, según sea manual o automática y según qué pieza haya fallado. Te explicamos cómo distinguirlo y cuándo compensa.</description>
-    <enclosure url="https://repararovender.es/assets/img/caja-cambios-averiada.jpg" length="49656" type="image/jpeg"/>
   </item>
 </channel>
 </rss>
