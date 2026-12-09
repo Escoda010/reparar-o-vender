@@ -6,7 +6,16 @@
   <atom:link href="https://repararovender.es/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Averías del coche y de la casa: síntomas, precios en España y cuándo compensa reparar, cambiar o vender.</description>
   <language>es-es</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:00:00 +0200</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 07:00:00 +0200</lastBuildDate>
+  <item>
+    <title>Caldera Saunier Duval: qué significan F.22, F.28 y los demás códigos</title>
+    <link>https://repararovender.es/blog/caldera-saunier-duval-codigos-error.html</link>
+    <guid isPermaLink="true">https://repararovender.es/blog/caldera-saunier-duval-codigos-error.html</guid>
+    <pubDate>Wed, 09 Dec 2026 07:00:00 +0200</pubDate>
+    <category>Hogar y bricolaje</category>
+    <description>Tu Saunier Duval se ha parado con un código F en la pantalla. Con los manuales oficiales de Saunier Duval España, te explicamos qué indica cada código, los dos casos que puedes resolver tú y cuándo hay que llamar al instalador.</description>
+    <enclosure url="https://repararovender.es/assets/img/caldera-saunier-duval-codigos-error.jpg" length="52050" type="image/jpeg"/>
+  </item>
   <item>
     <title>Caldera Vaillant: qué significan F.22, F.28 y F.29 y qué puedes hacer tú</title>
     <link>https://repararovender.es/blog/caldera-vaillant-codigos-error.html</link>
@@ -267,15 +276,6 @@
     <category>Electrodomésticos</category>
     <description>Hace ruido, pero el café sale a gotas o no sale. En nueve de cada diez cafeteras el culpable es la cal o un conducto obstruido, y se arregla con un descalcificador de 10 € y media hora. Te explicamos cómo hacerlo en superautomáticas, de cápsulas y de brazo.</description>
     <enclosure url="https://repararovender.es/assets/img/cafetera-no-sale-cafe.jpg" length="46545" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>El aire acondicionado no enfría: qué revisar antes de llamar al técnico</title>
-    <link>https://repararovender.es/blog/aire-acondicionado-no-enfria.html</link>
-    <guid isPermaLink="true">https://repararovender.es/blog/aire-acondicionado-no-enfria.html</guid>
-    <pubDate>Mon, 12 Oct 2026 07:00:00 +0200</pubDate>
-    <category>Hogar y bricolaje</category>
-    <description>Echa aire, pero templado. Antes de pagar una recarga de gas, revisa tres cosas que explican muchísimos casos: los filtros, el modo y la unidad exterior. Si no es nada de eso, te contamos qué puede ser y cuánto cuesta.</description>
-    <enclosure url="https://repararovender.es/assets/img/aire-acondicionado-no-enfria.jpg" length="47790" type="image/jpeg"/>
   </item>
 </channel>
 </rss>
