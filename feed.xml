@@ -6,7 +6,16 @@
   <atom:link href="https://repararovender.es/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Averías del coche y de la casa: síntomas, precios en España y cuándo compensa reparar, cambiar o vender.</description>
   <language>es-es</language>
-  <lastBuildDate>Wed, 09 Dec 2026 07:00:00 +0200</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 07:00:00 +0200</lastBuildDate>
+  <item>
+    <title>Caldera Baxi bloqueada: qué significan E118, E133 y los demás códigos</title>
+    <link>https://repararovender.es/blog/caldera-baxi-codigos-error.html</link>
+    <guid isPermaLink="true">https://repararovender.es/blog/caldera-baxi-codigos-error.html</guid>
+    <pubDate>Thu, 10 Dec 2026 07:00:00 +0200</pubDate>
+    <category>Hogar y bricolaje</category>
+    <description>Tu caldera Baxi muestra una E y un número, o un código del tipo H.02.07. Con los manuales oficiales, te explicamos qué significa cada uno, cuántas veces puedes rearmarla y qué códigos puedes resolver tú sin llamar al técnico.</description>
+    <enclosure url="https://repararovender.es/assets/img/caldera-baxi-codigos-error.jpg" length="43447" type="image/jpeg"/>
+  </item>
   <item>
     <title>Caldera Saunier Duval: qué significan F.22, F.28 y los demás códigos</title>
     <link>https://repararovender.es/blog/caldera-saunier-duval-codigos-error.html</link>
@@ -267,15 +276,6 @@
     <category>Tecnología</category>
     <description>Tienes contratados 600 Mb y en el salón no carga ni un vídeo. Casi nunca es la línea: es dónde está el router, la banda a la que te conectas o un aparato que se come la conexión. Te explicamos cómo averiguarlo y qué comprar solo si hace falta.</description>
     <enclosure url="https://repararovender.es/assets/img/wifi-lento-router.jpg" length="36813" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>La cafetera no saca café o sale muy poco: causas y cómo arreglarlo</title>
-    <link>https://repararovender.es/blog/cafetera-no-sale-cafe.html</link>
-    <guid isPermaLink="true">https://repararovender.es/blog/cafetera-no-sale-cafe.html</guid>
-    <pubDate>Tue, 13 Oct 2026 07:00:00 +0200</pubDate>
-    <category>Electrodomésticos</category>
-    <description>Hace ruido, pero el café sale a gotas o no sale. En nueve de cada diez cafeteras el culpable es la cal o un conducto obstruido, y se arregla con un descalcificador de 10 € y media hora. Te explicamos cómo hacerlo en superautomáticas, de cápsulas y de brazo.</description>
-    <enclosure url="https://repararovender.es/assets/img/cafetera-no-sale-cafe.jpg" length="46545" type="image/jpeg"/>
   </item>
 </channel>
 </rss>
